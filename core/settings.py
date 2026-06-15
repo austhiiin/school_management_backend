@@ -20,6 +20,7 @@ INSTALLED_APPS = [
     'corsheaders',
 
     'accounts',
+    'academics',
 ]
 
 MIDDLEWARE = [
@@ -106,3 +107,9 @@ STATIC_URL = 'static/'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 AUTH_USER_MODEL = 'accounts.CustomUser'
+
+##Email Configuration
+EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+DEFAULT_FROM_EMAIL = 'noreply@school.com'
+
+FRONTEND_URL = 'http://localhost:5173'
